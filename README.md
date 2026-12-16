@@ -68,7 +68,7 @@ Wi-Fi Scheduler lets you disconnect, connect, switch Wi-Fi networks, or renew yo
 - **Master ON / OFF Switch** — Pause or resume all schedules in one click from the top header or system tray icon.
 - **Activity Log &amp; Backups** — Filter run history by status or keyword and export logs or rule sets at any time.
 - **Light, Dark &amp; Auto Themes** — Switch themes, 12h or 24h clock format, startup launch, and wake catch-up window in Settings.
-- **Clean Windows Installer** — Per-user setup needs no administrator rights, creates Desktop and Start Menu shortcuts, chooses a safe install folder automatically, and updates in place while keeping your settings.
+- **Clean Windows Installer** — Per-user setup needs no administrator rights, creates Desktop and Start Menu shortcuts, installs straight into an empty folder, creates its own app folder if the chosen folder already has other files, and if an older version is found in the chosen folder it removes the old version completely and installs the new one, keeping your settings.
 
 ---
 
@@ -88,6 +88,7 @@ Wi-Fi Scheduler lets you disconnect, connect, switch Wi-Fi networks, or renew yo
 1. Open the **[Latest Release page](https://github.com/DinethPansiluW/wifi-off-scheduler/releases/latest)**.
 2. Download the Windows Setup installer (`.exe`).
 3. Run the installer, choose your install directory, and launch **Wi-Fi Scheduler** from the Desktop or Start Menu shortcut.
+   - If an older version is found in the folder you choose, the installer removes the old version's files and installs the new version there, keeping your settings. For a new install, it installs directly into an empty folder. If your chosen folder already contains other files, it automatically creates a new app folder inside it, so your own files are never touched.
 
 **System Requirements:** Windows 10 or Windows 11 (64-bit).
 
